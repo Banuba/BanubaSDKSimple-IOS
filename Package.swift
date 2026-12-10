@@ -2,8 +2,8 @@
 
 import PackageDescription
 
-let banubaUtilsVersion: Version = "1.55.2"
-let banubaCoreVersion: Version = "1.55.2"
+let banubaUtilsVersion: Version = "1.55.3"
+let banubaCoreVersion: Version = "1.55.3"
 
 let package = Package(
   name: "BanubaSdkSimple",
@@ -23,8 +23,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "BanubaSdkSimple",
-      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaSDKSimple/1.55.2/BanubaSdkSimple-1.55.2.xcframework.zip",
-      checksum: "5d16de85280ed80400372a74076a35c389e9657e87df22909a0b186b70de061b"
+      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaSDKSimple/1.55.3/BanubaSdkSimple-1.55.3.xcframework.zip",
+      checksum: "3e329e9642b09745bc6e9f2a50a47a764549c030ec7f6cfac2fac56205914159"
     ),
     .target(
       name: "BanubaSdkSimpleTarget",
